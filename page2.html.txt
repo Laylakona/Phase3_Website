@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Ethical Guidelines & Resources</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Ethical Use of AI in Education & Training</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="page1.html">Benefits & Concerns</a>
+  <a href="page2.html">Guidelines & Resources</a>
+</nav>
+
+<div class="container">
+  <h2>Ethical Guidelines</h2>
+  <ol>
+    <li>Ensure AI use follows national data privacy laws.</li>
+    <li>Promote transparency about how AI tools work.</li>
+    <li>Regularly evaluate AI for fairness and bias.</li>
+    <li>Provide human oversight for all AI-based decisions.</li>
+    <li>Offer training to teachers and learners about AI tools.</li>
+  </ol>
+
+  <h2>Useful Resources</h2>
+  <ul>
+    <li><a href="https://unesdoc.unesco.org/ark:/48223/pf0000376709" target="_blank">UNESCO Guidance on AI in Education</a></li>
+    <li><a href="https://www.oecd.org/education/education-and-ai/" target="_blank">OECD: AI in Education</a></li>
+    <li><a href="https://www.education.gov.za/" target="_blank">South African Department of Education</a></li>
+  </ul>
+
+  <p><strong>Source:</strong> Compiled from national and international AI ethics guidelines (Harvard Referencing style)</p>
+</div>
+
+<footer>
+  <p>© 2025 | Created by [Your Name]</p>
+</footer>
+
+</body>
+</html>

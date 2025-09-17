@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Benefits & Concerns of AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Ethical Use of AI in Education & Training</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="page1.html">Benefits & Concerns</a>
+  <a href="page2.html">Guidelines & Resources</a>
+</nav>
+
+<div class="container">
+  <h2>Benefits</h2>
+  <ul>
+    <li>Personalised learning for students.</li>
+    <li>Efficient assessment and feedback tools.</li>
+    <li>Support for learners with disabilities.</li>
+    <li>Data-driven decision-making for curriculum planning.</li>
+  </ul>
+
+  <h2>Concerns</h2>
+  <ul>
+    <li>Bias in AI algorithms affecting fairness.</li>
+    <li>Privacy and data security risks.</li>
+    <li>Over-reliance on automated systems.</li>
+    <li>Job displacement of educators or trainers.</li>
+  </ul>
+
+  <img src="ai_ethics2.jpg" alt="AI ethics concept image">
+
+  <p><strong>Source:</strong> Adapted from UNESCO AI in Education Guidelines (2023)</p>
+</div>
+
+<footer>
+  <p>© 2025 | Created by [Your Name]</p>
+</footer>
+
+</body>
+</html>
